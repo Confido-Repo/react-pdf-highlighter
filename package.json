@@ -38,7 +38,7 @@
   },
   "dependencies": {
     "debounce": "^3.0.0",
-    "react-rnd": "^10.5.3"
+    "react-rnd": "^10.5.6"
   },
   "repository": {
     "type": "git",
